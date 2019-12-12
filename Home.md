@@ -1,3 +1,3 @@
 Welcome to the script wiki!
 
-[[シェビチェフ]]
+[[シェビチェフ（北古賀）]]
