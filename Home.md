@@ -1,3 +1,3 @@
-Welcome to the script wiki!
+# スクリプト使い方
 
 [[シェビチェフ（北古賀）]]
