@@ -21,6 +21,7 @@
 - [[Bayesian Block （佐々木）]]
 - [[シェビチェフ（北古賀）]]
 - [[flare_detect (岡本) ]]
+- [[yuido (sato) ]]
 
 ## 観測班
 
